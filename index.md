@@ -9,8 +9,8 @@ header:
     - label: "Button"
       url: "/sample/"
 excerpt: " "
-intro:
-  - excerpt: ""
+intro: 
+  - excerpt: "인공지능학과 1학년 고도원입니다."
 ---
 
 {% include feature_row id="intro" type="center" %}
