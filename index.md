@@ -15,8 +15,11 @@ intro:
 
 {% include feature_row id="intro" type="center" %}
 
-## Title
+## Introduction
 
-Body
+Name : Muhammad Ikhwan Zarif bin Sabar
+Department : Artificial Intelligence 
+Profile Picture : /Download/IMG_6490.jpg
+Description : I am from Malaysia. My hobby is playing games, and I prefer study coding rather to write. 
 
 ![collegeofcomputing](/assets/images/collegeofcomputing.jpg)
