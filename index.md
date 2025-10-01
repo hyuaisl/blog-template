@@ -15,8 +15,8 @@ intro:
 
 {% include feature_row id="intro" type="center" %}
 
-## Title
+## Title1
 
-Body
+Hello my name is Heesung Min
 
 ![collegeofcomputing](/assets/images/collegeofcomputing.jpg)
