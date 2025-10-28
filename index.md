@@ -18,5 +18,6 @@ intro:
 ## Title
 
 Body
-
+인공지능학과
+윤호영
 ![collegeofcomputing](/assets/images/collegeofcomputing.jpg)
